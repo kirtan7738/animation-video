@@ -64,6 +64,7 @@ Use at steps 1, 3, 4, 6, 7 and 10. Every row really happened. Add new rows after
 | Glow washes out faces or words | Close-up in the brightest shot | Less glow there |
 | A shape looks like something else (handles like eyes) | Prompt C in `viewer.md` | Change the shape |
 | A sliver or a cut thing at the edge, worst when it is a sign or a label with words | Look along all four edges, also at the ends of camera moves and wherever the camera rests | Show all of it, or none: move the camera back, or closer |
+| The camera goes back and the end of the painted background shows (a strip of another colour along the top) | Look at the four edges again after every change of the camera | Move the scene up or down, zoom a little less, or paint the background larger |
 | Camera shake, two camera moves | Strip | One slow move per shot |
 
 ## Words
@@ -93,6 +94,8 @@ Use at steps 1, 3, 4, 6, 7 and 10. Every row really happened. Add new rows after
 | Fault | How to see it | Fix |
 |---|---|---|
 | Whole film drawn again for a small repair | | `reuse.mjs`; a copy of the film's folder before every render |
+| One fault repaired, the film drawn again, and the same check fails for another reason | A line of the report can name two faults ("past the left line, past the right line"), and only the worst second is shown | Read the whole report and list every fault first. After the repair, draw a few stills of each place and run the words check on them before the render |
+| Pale bands or blocks in a sky or a soft colour change, only in some pictures | Draw about 100 pictures with the graphics card and with the processor, compare them, and look at the worst ones by eye | Final film with the way that is clean, even when it is slower; the quick way for drafts. Test again for each look: 3D can be clean on the card where flat drawings are not |
 | Old wrong pictures kept by mistake | The film changed again after reusing | Delete the new pictures folder and run it again |
 | Repair moved everything after it in time | | Change times before the render; put all longer holds into one repair |
 | Render killed, nothing saved | Low memory | Pictures saved one by one, continue where it stopped, fewer workers |

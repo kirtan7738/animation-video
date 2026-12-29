@@ -1,6 +1,7 @@
 # What changed in this skill
 Newest first. One line each: date, what was added or removed, which fault caused it.
 
+- 2026-12-29: read every fault in a report before drawing again; edge of the background seen after a camera change; pale bands from the graphics card (card about twice as fast, but 3 of 150 pictures were spoiled).
 - 2026-12-29: a sign with words cut by the edge while the camera rested.
 - 2026-12-29: a last line that could be read two ways.
 - 2026-12-29: opening line and product line to fill in at step 1, `look.py opening`, one more question for the stranger. Strangers often said that the first 3 seconds hardly move, and that they would not look for the product. Paper test: two plans with the new lines named an action for each second and what the story loses without the product; the two older plans used the product well, but said neither.
