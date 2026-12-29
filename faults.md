@@ -74,6 +74,7 @@ Use at steps 1, 3, 4, 6, 7 and 10. Every row really happened. Add new rows after
 | Key line shown for the shortest time | Compare times: which line has the most? | The answer and the last line stay longest |
 | Pale on pale, dark on dark | `words.py` with the picture | Change the colour, not a box |
 | Snow, cards or bodies pass over words | Strip while words are up | Words on top, moving things elsewhere |
+| A line can be read two ways, and one way says the opposite ("not one of them" heard as "only one") | Read the first and last line fast, once; ask what else it could mean | The plainest words, no clever turn |
 | Words squeezed between two things | Close-up | Clear space of about one line around it |
 | The answer to a question is up shorter than the question | `words.py`; stranger says "I never saw what happened" | Give the answer the longer time; take it from a still ending |
 | No words at the first moment | Picture at 0 s | First line is there from the start |
