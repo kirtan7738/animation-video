@@ -63,7 +63,7 @@ Use at steps 1, 3, 4, 6, 7 and 10. Every row really happened. Add new rows after
 | Things float | Feet, cups, hands without shadow | Contact shadow, one direction |
 | Glow washes out faces or words | Close-up in the brightest shot | Less glow there |
 | A shape looks like something else (handles like eyes) | Prompt C in `viewer.md` | Change the shape |
-| A sliver or a cut thing at the edge | Look along all four edges, also at the ends of camera moves | Show more of it, or none |
+| A sliver or a cut thing at the edge, worst when it is a sign or a label with words | Look along all four edges, also at the ends of camera moves and wherever the camera rests | Show all of it, or none: move the camera back, or closer |
 | Camera shake, two camera moves | Strip | One slow move per shot |
 
 ## Words
