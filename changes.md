@@ -1,6 +1,7 @@
 # What changed in this skill
 Newest first. One line each: date, what was added or removed, which fault caused it.
 
+- 2026-12-30: product must start the story; clothes, hands and shot-change faults (five rows) from a couple film.
 - 2026-12-30: `details.md` (shot sheet with numbers that fit, person sheet, walk, weather, sound with a place, realistic look, skeleton rig, cloth folds, nine special words with when to use them and a text for prompts). From a prompt the user found online; its rules against asking the user, against a first draft and against words on screen were left out. Not yet tried in a real film.
 - 2026-12-30: `places.md` with a place sheet of ten points for any place and style, a place check in step 4, a tested example street, five faults found while building it (user asked for believable places in every video). Three paper tests by new agents (flat clinic, paper sea at night, 3D clay forest) then added: close-ups, no place, journeys, night, story lights, time passing, moving backgrounds, clean places, sizes, 3D nature, and which rule wins. The nature part is not yet tried in a real film.
 - 2026-12-29: read every fault in a report before drawing again; edge of the background seen after a camera change; pale bands from the graphics card (card about twice as fast, but 3 of 150 pictures were spoiled).
@@ -12,3 +13,20 @@ Newest first. One line each: date, what was added or removed, which fault caused
 - 2026-12-29: ghost hand under a glow, arm that reads as an object, answer shown shorter than its question (from the last repairs).
 - 2026-12-29: first version, from finished films. The look needs 5 or 6 frames (user).
 - 2026-12-29: after a paper test by a new agent: draft at 12 pictures a second, sound step, fault checker named in steps 4 and 6, limit of three story rounds, pictures counted from 1.
+- 2026-12-30: six rows on faces, hair choice, reading eyes, reaching hands, finger outlines and another day (from the key frames of a two-person bed story).
+- 2026-12-30: seven rows on whole hands at an edge, things that move by themselves, fixed order of overlaps, wipe instead of dissolve, whose phone it is, last line with two meanings (found by the fault checker and the stranger before the render).
+- 2026-12-30: four rows from the user on a finished film: shaking hands, topic not clear, action without a reason, still opening.
+- 2026-12-30: flow test in step 1 and six rows on why a finished film was discarded for its story.
+- 2026-12-30: nine rows from drawing key frames (missing "why", logo spacing, lying and hanging bodies, cloth and paper).
+- 2026-12-30: six rows from making a finished film: a gift must be used at the end, old things leave, hands never vanish, nothing moves without a hand, cut bodies after a repair, picture edges.
+- 2026-12-30: two more rows (own colour for each person's thing, ask "why?" up to the last picture). Note: a test viewer started inside a project can see the project notes, so its score is too kind; say so in the report.
+- 2026-12-30: four rows from key frames of a sofa story (hand of the wrong side, sound without a source, label with two meanings, fright that looks like a wink), all found by test viewers before the user saw them.
+- 2026-12-30: four rows from the finished sofa film: forearm swings in an arc, words wait for the old picture, a question must not ask what the hook already told, name the noun. All found before the render.
+- 2026-12-30: six rows from the first key frames of a new couple (new people means really new, thumb side, sitting, shoulders, mirrored feet, hand under cloth). Three were found by test viewers, two by the user first.
+- 2026-12-30: two rows from the lying and cuddling frames: a lying body too short (found by a test viewer), an arm that stretches (the user's fix: move the people closer).
+- 2026-12-30: five rows from the moving draft of the cuddling film: hand folding at the wrist, sock that jumps on, words across a window, who speaks first, the empty sweet part. All found by the viewer and the fault checker before the render.
+- 2026-12-30: four rows from the leg and arm repair of the cuddling film (user asked for it after the first finished version; the flat blanket was already known before the render and should have been repaired then).
+- 2026-12-30: safe area at the top 154 -> 260 in tools/settings.json and one row about covers: the user saw the first sentence cut on TikTok in videos that had passed the old check.
+- 2026-12-30: two rows from the fault checker on the repaired cuddle (hugging wrist, hole under a lifted sweater). It looked after the render; next time let it look at the strips before.
+- 2026-12-30: ten points at the top of `faults.md` (what users found most over six films), step 11 "Hand over" with the cover cut, one excuse ("I will name it in the report"), three rows from moving words in finished films. The user asked to keep the lessons up to date.
+- 2026-12-30: `hooks.md`: two shapes, six kinds of hook with counts from 70 successful videos, hook lines from our own films, a test list. Linked into steps 1 and 6. The user asked for the hook lessons.

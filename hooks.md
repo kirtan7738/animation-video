@@ -1,0 +1,70 @@
+# Hooks: how the first three seconds hold a viewer
+
+Use at step 1 (writing), step 3 (first frame) and step 6 (`look.py opening`).
+
+**Where this comes from**
+- **Counted:** 70 short relationship videos that did well in December 2026 (50 Instagram reels, 20 TikToks), looked at picture by picture. Only winners were counted, so a weak video can have the same hook.
+- **From our films:** six finished films, judged by the user and by test viewers, not yet by real views.
+- **Advice:** from other creators, not tested by us. Marked below.
+
+## 1. Choose the shape first
+| | **"Send it"**, up to 20 s | **"Stay for it"**, over 45 s |
+|---|---|---|
+| What the viewer thinks | "This is us", and sends it to someone | "What happens next?", and stays |
+| Shares for each 100 likes (middle value) | 77 | 21 |
+| Cuts | usually none, one single shot | a new picture about every 3 s |
+| Build | odd or clear picture, one question, the answer is a face with a feeling | problem in one line, a rule with a price, small new problems, a twist |
+
+Do not mix them: a 30 s film with six small jokes was neither, and was thrown away.
+
+## 2. Six hooks that worked (counted, 70 videos)
+| Hook | How many | How it works | Pattern to fill in |
+|---|---|---|---|
+| One picture tells it all | 18 | Understood with no sound and no reading | two people, one odd thing between them |
+| The fight has already started | 13 | The first line is the problem, no greeting | "You did __ without me." |
+| It talks to you | 13 | "Your girlfriend", "would you" | "Would you forgive __?" |
+| Odd or cute picture | 10 | Needs a second look | a shape that turns out to be two people |
+| The title makes a promise | 9 | A number, a rule, something that makes no sense | "He lives above his job and needs two hours to get home." |
+| Trouble they cannot see | 7 | The viewer knows more than the person | something behind them, under the bed, on the phone |
+
+**In the first second of those videos**
+- 49 of 70 had words on screen. The other 21 had a picture that explained itself.
+- Something already moved. Almost none opened with a logo, a greeting or a title card.
+- In most reels about couples both people were already in the picture.
+- A quick first cut is not needed: only 23 of 70 cut in the first 3 s.
+
+## 3. Hook lines from our own films
+| Kind of line | Why it held | Watch out |
+|---|---|---|
+| A secret about the other person ("One question just exposed my girlfriend.") | Two questions open at once: which question, and what did she do? | A strong word promises something dark. The real answer must be a nice surprise and come soon |
+| A serious word that turns harmless ("My girlfriend is cheating on me." / "With our show.") | The turn comes within 5 s and is the first laugh | Without the quick turn it feels like a trick |
+| A lie the picture shows at once ("I'm not cold.", said shivering) | Words and picture disagree, so the viewer looks closer | The shiver must be visible in the first picture, and it must be clear who speaks |
+| A promise we see being broken ("No gifts this year.", said under a table with a gift) | The viewer knows more than the partner | People ask "why did they promise that?" Say the reason in the same line |
+
+## 4. Write it
+1. Fill in the opening line of `SKILL.md`: what already happens at 0 s, what changes by 1 s and 2 s, what the viewer wants to know by 3 s.
+2. Write three hooks of **different kinds**, not three wordings of one. Choose with the user.
+3. Chain the questions: each answer opens the next one. If the film could stop at 5 s with nothing open, the hook was answered too early.
+4. End where it began: the last picture or line gives the first one a new meaning. No outro on a short film.
+5. Only true, ordinary moments. "Nobody does that" kills a hook faster than a dull line.
+
+**Four checks (advice):** is the subject clear, is there a reason to stay, are the words easy, is there only one way to understand it?
+
+## 5. Test it
+- [ ] Sound off, first picture only, one second: can a stranger name the problem?
+- [ ] After 3 s the stranger says what they want to know. "Nothing" means a new hook, not a nicer drawing.
+- [ ] Both people, or the person and the odd thing, are in the first picture.
+- [ ] An action by a person starts before 1 s. Snow, blinking and a slow camera do not count.
+- [ ] Hook words are there from the first picture. They stay about 3 s, or as long as `words.py` asks when the line is very short and also spoken.
+- [ ] Words sit inside the cover cut (y 260 to 1680 of 1920) and off faces.
+- [ ] The strongest line is the largest.
+- [ ] The story really gives what the hook promises.
+- [ ] It is clear who would send this to whom.
+
+## 6. Do not
+- Copy a line, a character or a drawing from a viral video. Take the kind of hook and the order of events, and make the words, people and pictures new.
+- Start with a logo, "wait for it", or words over an unchanged picture.
+- Promise a result or views. A good hook raises the chance, nothing more.
+
+## 7. After posting
+Look at how many viewers leave in the first 3 s, how many send it on, and how long they watch, at 3 days and at 7 days. Judge about ten videos together, not one. Then change the tables above, and mark the row "from real views".

@@ -2,7 +2,7 @@
   "width": 1080, "height": 1920, "fps": 60,
   "video_codec": "h264", "pixel_format": "yuv420p",
   "loudness": -14.0, "loudness_tolerance": 1.0, "true_peak_max": -1.0,
-  "safe_area": { "left": 60, "top": 154, "right": 130, "bottom": 384 },
+  "safe_area": { "left": 60, "top": 260, "right": 130, "bottom": 384 },
   "min_font_px": 56,
   "reading": { "start": 0.5, "per_word": 0.3, "min": 1.2 },
   "min_contrast": 3.0,
