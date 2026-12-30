@@ -14,7 +14,7 @@ One sheet for each place, before drawing it. "None, because ..." is a good answe
 | # | Point | The question | Street, as an example |
 |---|---|---|---|
 | 1 | Bevels and chamfers | Which edges catch the light? | Sills, kerbs, cornices |
-| 2 | Modular parts | Which parts repeat, and what changes each time? | Windows, balconies, awnings, tanks |
+| 2 | Modular parts | Which parts repeat, and what changes each time? A long row: shape grammar, `details.md` section 8 | Windows, balconies, awnings, tanks |
 | 3 | Textures | What is each large surface made of, and how big is one piece of it? | Brick 21 x 7 cm, plaster, asphalt |
 | 4 | Roughness | What is matte, what is satin, what shines? | Matte walls, satin railings, worn tar |
 | 5 | Normal and bump | Where are grooves, and what stands out? | Mortar lines, raised cobbles |
@@ -85,6 +85,7 @@ Never add realism that breaks the approved look. Two rows fit, such as 3D and cl
 - Stones: a ball with seeded bumps, squashed. Path: another colour and smoother ground, with small stones along its edges.
 - Depth: rows of trees at about 2, 8, 20 and 40 m, with open gaps between them.
 
+**Every 3D place:**
 - Bevel: 1 cm thin wood, 3 cm frames, 5 to 7 cm walls.
 - Roughness: plaster 0.9, brick 0.8 to 0.95, wood 0.75, paint 0.4 to 0.55, satin metal 0.35, glass 0.15.
 - Draw colour, height and roughness from the same shapes. Make the normal map from the height picture.

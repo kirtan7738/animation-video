@@ -10,6 +10,7 @@ A skill for Claude Code that helps make animated videos (reels, shorts, explaine
 | `SKILL.md` | The steps, from the message to the finished video |
 | `faults.md` | Faults that really happened, how to see them, how to fix them |
 | `places.md` | Ten points that make any place believable: street, room, bus, forest and more, in any style |
+| `details.md` | Shot sheet, person sheet, walking, weather, sound, and the realistic look |
 | `examples/` | A tested 3D street that shows all ten points |
 | `viewer.md` | Questions for the stranger and for the fault checker |
 | `project-settings.md` | A page to fill in for each project |
