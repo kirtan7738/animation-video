@@ -18,6 +18,8 @@ Use at step 1 (writing), step 3 (first frame) and step 6 (`look.py opening`).
 Do not mix them: a 30 s film with six small jokes was neither, and was thrown away.
 
 ## 2. Six hooks that worked (counted, 70 videos)
+Every one of the 70, with link, first picture, question and ending: `hooks-70.md`.
+
 | Hook | How many | How it works | Pattern to fill in |
 |---|---|---|---|
 | One picture tells it all | 18 | Understood with no sound and no reading | two people, one odd thing between them |
@@ -40,6 +42,18 @@ Do not mix them: a 30 s film with six small jokes was neither, and was thrown aw
 | A serious word that turns harmless ("My girlfriend is cheating on me." / "With our show.") | The turn comes within 5 s and is the first laugh | Without the quick turn it feels like a trick |
 | A lie the picture shows at once ("I'm not cold.", said shivering) | Words and picture disagree, so the viewer looks closer | The shiver must be visible in the first picture, and it must be clear who speaks |
 | A promise we see being broken ("No gifts this year.", said under a table with a gift) | The viewer knows more than the partner | People ask "why did they promise that?" Say the reason in the same line |
+
+### What we changed in our openings
+| Film | Before | After | Why |
+|---|---|---|---|
+| Stolen hoodies | A silent theft behind his back, the talk starts later | He tells us at once: "One question just exposed my girlfriend." | A line to the viewer opens a question; the theft only showed the topic |
+| Search history | "My girlfriend just borrowed my phone. I forgot about my last search." | Rewritten: she already pulls the phone from his hand, "My girlfriend just opened my search history." | The first one was slow and nobody knew what the film was about. The film was thrown away all the same: a better hook does not save a story of loose jokes |
+| No gifts | He thinks "We said no gifts this year." | "We're saving for a house, so no gifts this year. I lied." | The reason stops the question "why did they decide that?", and "I lied" opens the real one |
+| Watched ahead | 36 s, he looks at us and says she is cheating | 21 s in one shot, the same line, he is already turning to us in the first picture, the words stay over 3 s, the turn ("With our show.") comes at once | 36 s lay between the two lengths that did best |
+| Not cold | The video we learned from has no words | Our own short lie, "I'm not cold.", heard and read in the first picture while she shivers | Words and picture disagree, and the same lie comes back at the end |
+| All of them | The first sentence stood too high | Moved down, y 260 or lower | The cover cut the hook in half; a hook nobody can read is no hook |
+
+None of these has real views yet. Fill in what happened after posting.
 
 ## 4. Write it
 1. Fill in the opening line of `SKILL.md`: what already happens at 0 s, what changes by 1 s and 2 s, what the viewer wants to know by 3 s.

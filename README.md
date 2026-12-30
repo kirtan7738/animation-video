@@ -10,6 +10,7 @@ A skill for Claude Code that helps make animated videos (reels, shorts, explaine
 | `SKILL.md` | The steps, from the message to the finished video |
 | `faults.md` | Faults that really happened, how to see them, how to fix them |
 | `hooks.md` | The first three seconds: six kinds of hook counted in 70 successful videos, how to write one, how to test it |
+| `hooks-70.md` | All 70 openings one by one, sorted by kind |
 | `places.md` | Ten points that make any place believable: street, room, bus, forest and more, in any style |
 | `details.md` | Shot sheet, person sheet, walking, weather, sound, and the realistic look |
 | `examples/` | A tested 3D street that shows all ten points |

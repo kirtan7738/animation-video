@@ -30,3 +30,4 @@ Newest first. One line each: date, what was added or removed, which fault caused
 - 2026-12-30: two rows from the fault checker on the repaired cuddle (hugging wrist, hole under a lifted sweater). It looked after the render; next time let it look at the strips before.
 - 2026-12-30: ten points at the top of `faults.md` (what users found most over six films), step 11 "Hand over" with the cover cut, one excuse ("I will name it in the report"), three rows from moving words in finished films. The user asked to keep the lessons up to date.
 - 2026-12-30: `hooks.md`: two shapes, six kinds of hook with counts from 70 successful videos, hook lines from our own films, a test list. Linked into steps 1 and 6. The user asked for the hook lessons.
+- 2026-12-30: `hooks-70.md` (all 70 openings with link, question and ending) and a before/after table of our own openings in `hooks.md`. The user asked for both.
