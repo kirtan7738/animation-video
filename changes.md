@@ -1,6 +1,7 @@
 # What changed in this skill
 Newest first. One line each: date, what was added or removed, which fault caused it.
 
+- 2026-12-30: `places.md` with a place sheet of ten points for any place and style, a place check in step 4, a tested example street, five faults found while building it (user asked for believable places in every video). Three paper tests by new agents (flat clinic, paper sea at night, 3D clay forest) then added: close-ups, no place, journeys, night, story lights, time passing, moving backgrounds, clean places, sizes, 3D nature, and which rule wins. The nature part is not yet tried in a real film.
 - 2026-12-29: read every fault in a report before drawing again; edge of the background seen after a camera change; pale bands from the graphics card (card about twice as fast, but 3 of 150 pictures were spoiled).
 - 2026-12-29: a sign with words cut by the edge while the camera rested.
 - 2026-12-29: a last line that could be read two ways.

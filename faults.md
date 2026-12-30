@@ -61,6 +61,11 @@ Use at steps 1, 3, 4, 6, 7 and 10. Every row really happened. Add new rows after
 | Night sky turns grey | Look at windows and skies halfway through a change | Mixing blue with gold gives mud. Go through a middle colour, or change it only at the scene change |
 | Looks like flat shapes laid on each other, cheap or made by AI | 5 or 6 frames beside a picture the user likes | Depth, one main light, soft shading, near / middle / far |
 | Things float | Feet, cups, hands without shadow | Contact shadow, one direction |
+| One big blank wall closes the view, the place has no depth | Name the near, middle and far layer | Several smaller shapes far away, each layer paler |
+| Bright gaps where a wall meets the ground, or at the horizon | Zoom along the bottom of every wall and along the horizon | Ground reaches under the walls; the sky ends in the colour of the haze |
+| A wire ends in the air | Follow every wire, pipe and rope to both ends | Fix both ends to something |
+| Windows look like empty holes | Zoom on one near window | Curtain, frame and a soft change of light |
+| Front of the place too dark after adding a low sun | Look at the still at 360 px wide | More light from the sky, the sun stays the same |
 | Glow washes out faces or words | Close-up in the brightest shot | Less glow there |
 | A shape looks like something else (handles like eyes) | Prompt C in `viewer.md` | Change the shape |
 | A sliver or a cut thing at the edge, worst when it is a sign or a label with words | Look along all four edges, also at the ends of camera moves and wherever the camera rests | Show all of it, or none: move the camera back, or closer |

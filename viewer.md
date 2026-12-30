@@ -28,7 +28,7 @@ Make the pictures with `python tools/look.py whole <video or folder>`; the folde
 ## B. The fault checker (steps 4 and 6)
 Give it the close-ups and strips, never only the small sheets.
 > You are the last person to check a short animated film. It is drawn by code, so anything can still be changed. Look ONLY at these pictures with the Read tool: [paths]. Do not open anything else.
-> Go through each picture part by part: faces, hair, neck, shoulders, arms, every hand and finger, what each hand holds, where two people touch, legs and feet, furniture, light and shadow, picture edges, words.
+> Go through each picture part by part: faces, hair, neck, shoulders, arms, every hand and finger, what each hand holds, where two people touch, legs and feet, furniture, light and shadow, picture edges, words. Then the place behind them: does everything touch something, does every wire or pipe end somewhere, is there one light side, are there empty windows, bright gaps or exact copies, and is the person still seen first?
 > List every fault, worst first: its time, what exactly is wrong, what it looks like instead, and whether you are sure or only suspect it. Then say which moments you could not judge from these pictures.
 
 ## C. One unclear picture
