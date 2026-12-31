@@ -18,11 +18,14 @@ def jumps(video, fps, cuts, w, h):
         f = np.frombuffer(b, np.uint8).reshape(H, W).astype(np.int16)
         if last is not None: d.append(np.abs(f - last).reshape(H // 30, 30, W // 30, 30).mean((1, 3)))
         last = f
-    out = []
+    out, planned = [], set()
+    for c in cuts:  # only the one biggest change at a planned cut is the cut; a second one beside it is a flash
+        w_ = [i for i in range(len(d)) if abs((i + 1) / fps - c) < 2.5 / fps]
+        if w_: planned.add(max(w_, key=lambda i: d[i].mean()))
     for i in range(len(d)):
         t = (i + 1) / fps
-        if any(abs(t - c) < 2.5 / fps for c in cuts): continue
-        near = [d[j] for j in (i - 4, i - 3, i - 2, i + 2, i + 3, i + 4) if 0 <= j < len(d)]  # i-1 and i+1 are left out: a one-picture flash fills two of them
+        if i in planned: continue
+        near = [d[j] for j in (i - 4, i - 3, i - 2, i + 2, i + 3, i + 4) if 0 <= j < len(d) and j not in planned]  # i-1 and i+1 are left out: a one-picture flash fills two of them
         if not near: continue
         lim = np.max(near, 0) * 2.5 + 6  # a fast move raises its neighbours too; a pop stands alone
         if (d[i] > lim).any(): y, x = np.unravel_index(np.argmax(d[i] - lim), lim.shape); out.append((float(d[i][y, x] - lim[y, x]), f"picture jumps at {t:.2f} s near x {round((x + .5) * 30 * w / W)}, y {round((y + .5) * 30 * h / H)}"))
@@ -35,8 +38,10 @@ def main():
     v = next((s for s in I["streams"] if s["codec_type"] == "video"), None); au = next((s for s in I["streams"] if s["codec_type"] == "audio"), None)
     if not v: raise SystemExit("no picture in this file")
     n, m = map(int, v["avg_frame_rate"].split("/")); fps = n / m
-    for name, got, want in (("size", f'{v["width"]}x{v["height"]}', f'{S["width"]}x{S["height"]}'), ("pictures a second", round(fps, 3), S["fps"]), ("video codec", v["codec_name"], S["video_codec"]), ("pixel format", v["pix_fmt"], S["pixel_format"])):
+    for name, got, want in (("size", f'{v["width"]}x{v["height"]}', f'{S["width"]}x{S["height"]}'), ("video codec", v["codec_name"], S["video_codec"]), ("pixel format", v["pix_fmt"], S["pixel_format"])):
         if got != want: bad.append(f"{name}: {got}, expected {want}")
+    want = S["fps"] if isinstance(S["fps"], list) else [S["fps"]]
+    if round(fps, 3) not in want: bad.append(f"pictures a second: {round(fps, 3):g}, expected {' or '.join(map(str, want))}")
     e = run(["ffmpeg", "-hide_banner", "-i", o.video, "-vf", f'blackdetect=d=0.05:pix_th=0.10,freezedetect=n=0.0005:d={S["longest_still"]}', "-an", "-f", "null", "-"])[2]
     planned = lambda s: any(x - .05 <= s[0] and s[1] <= y + .05 for x, y in ok)
     bad += [f"black picture {s:.2f}-{t:.2f} s" for s, t in spans(e, "black_start", "black_end", end) if not planned((s, t))] + [f"nothing moves {s:.2f}-{t:.2f} s" for s, t in spans(e, "freeze_start", "freeze_end", end) if not planned((s, t))]
@@ -47,6 +52,8 @@ def main():
         if p > S["true_peak_max"]: bad.append(f'highest peak {p:.1f} dB, must be {S["true_peak_max"]} or lower')
     elif not o.silent: bad.append("no sound (use --silent if that is planned)")
     j, k = jumps(o.video, fps, [float(c) for c in o.cuts.split(",") if c], v["width"], v["height"]); print(f"{end:.2f} s, {k} sudden changes to look at"); [print("  look:", x) for x in j]
+    lo, hi = S.get("between_lengths", (0, 0))
+    if lo < end < hi: print(f"  look: {end:.0f} s lies between the two lengths that did best in our study of short relationship videos (up to {lo} s, over {hi} s)")
     print("CHECK PASS" if not bad else "CHECK FAIL"); [print("  -", b) for b in bad]; return 1 if bad else 0
 
 

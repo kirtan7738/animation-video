@@ -49,7 +49,7 @@ Details never repair a weak story. The opening line, the plain-shape draft, the 
 - The foot rolls: heel, ball, toe. The heel of the back foot lifts late.
 - A foot that carries weight stays on one spot of the ground. Fix the foot first, then bend knee and hip to reach it (two-bone IK).
 - The body rises and falls about 35 mm for an adult, twice in each double step. Hips tilt, shoulders turn the other way, the head stays quiet.
-- **Check:** `look.py strip` with 24 pictures of one double step. Does the person have weight? Do they roll, or stamp?
+- **Check:** draw one double step at the full rate of the film, then `look.py strip` with about 24 pictures of it. Does the person have weight? Do they roll, or stamp?
 
 **Things that follow**
 - Coat, hair, bag and scarf move after the body and stop after it. Heavy things later and less.

@@ -8,6 +8,7 @@ A skill for Claude Code that helps make animated videos (reels, shorts, explaine
 | File | What it is for |
 |---|---|
 | `SKILL.md` | The steps, from the message to the finished video |
+| `script.md` | From an idea to a script: shape, story, hook, timestamps, checks. Can be used alone |
 | `faults.md` | Faults that really happened, how to see them, how to fix them |
 | `hooks.md` | The first three seconds: six kinds of hook counted in 70 successful videos, how to write one, how to test it |
 | `hooks-70.md` | All 70 openings one by one, sorted by kind |
@@ -16,7 +17,7 @@ A skill for Claude Code that helps make animated videos (reels, shorts, explaine
 | `examples/` | A tested 3D street that shows all ten points |
 | `viewer.md` | Questions for the stranger and for the fault checker |
 | `project-settings.md` | A page to fill in for each project |
-| `tools/` | Close-ups, movement strips, word checks, checks of the finished video |
+| `tools/` | Script times, close-ups, movement strips, word checks, checks of the finished video |
 | `changes.md` | What changed and why |
 
 ## Install

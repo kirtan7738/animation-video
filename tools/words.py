@@ -42,7 +42,13 @@ def main():
     for i, a1 in enumerate(W):
         for b in W[i + 1:]:
             if min(a1["out"], b["out"]) - max(a1["in"], b["in"]) > .05 and min(a1["box"][2], b["box"][2]) > max(a1["box"][0], b["box"][0]) and min(a1["box"][3], b["box"][3]) - max(a1["box"][1], b["box"][1]) > .12 * min(a1["size"], b["size"]): bad.append(f'"{a1["text"]}" and "{b["text"]}" are on top of each other')
-    print(f"{len(W)} lines:", "WORDS PASS" if not bad else "WORDS FAIL"); [print("  -", b) for b in bad]
+    order = sorted(G.values(), key=lambda g: min(w["in"] for w in g)); up = lambda g: max(w["out"] for w in g) - min(w["in"] for w in g); hook = S.get("hook_seconds", 0); look = ""
+    if order and up(order[0]) + .01 < hook:
+        say = f'the hook "{" / ".join(w["text"] for w in order[0])}" stays {up(order[0]):.1f} s, it needs about {hook:g} s'
+        if len(order) > 1 and min(w["in"] for w in order[1]) - max(w["out"] for w in order[0]) <= .5: look = say + ". Fine only when the next line finishes the same hook"
+        else: bad.append(say)
+    print(f"{len(W)} lines:", "WORDS FAIL" if bad else "WORDS PASS" + (", BUT THE CONTRAST WAS NOT CHECKED" if unseen else "")); [print("  -", b) for b in bad]
+    if look: print("  look:", look)
     if unseen: print(f"  contrast NOT checked for {len(unseen)} line(s), no picture given:", "; ".join(unseen[:6]))
     return 1 if bad else 0
 

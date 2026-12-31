@@ -1,8 +1,18 @@
 # The stranger and the fault checker
 
-Two different new agents. Each must be **new** (never a fork, never one that saw this film) and only reads. Give them picture paths and nothing else: no title, story, message, brand or worry. The more they know, the less the test is worth.
+A cold reader for the script, a stranger and a fault checker for the pictures. Each must be **new** (never a fork, never one that saw this film) and only reads. The cold reader gets only text, the others picture paths and nothing else: no title, story, message, brand or worry. The more they know, the less the test is worth.
 
-Make the pictures with `python tools/look.py whole <video or folder>`; the folder name it prints gives nothing away.
+Make the pictures with `python tools/look.py whole <video or folder>`; the folder name it prints gives nothing away. A folder that holds the whole draft needs `--fps 12`. Key frames (one still per shot) carry only numbers: add "picture 1 = 0 s, picture 2 = 4 s, ..." to the prompt. The stills without words stay in another folder.
+
+## A0. The cold read (step 1, before drawing)
+Give a new agent only the seconds, pictures and words of the script, typed into the prompt. No title, message, reasons or notes.
+> You are an ordinary person scrolling on your phone. Below is a description of a short cartoon video (__ seconds). Use no tools and open no files. Do not be kind: a dull or confusing moment you hide will bore thousands of people.
+> [seconds, what we see, words]
+> 1. After 3 seconds: what is happening, stay or scroll, what do you want to know? 2. The message in one sentence, how sure (0-10)? 3. Every moment that is dull, confusing, or makes you ask "but why?", with its time. 4. Which line would a real person not say, and what would they say? 5. Did you see the ending coming, and when? 6. What do you feel, at which second? 7. Would you send it, to whom, with what words? 8. Would you write a comment? What exactly? 9. The one change that would help most.
+
+**Pass:** its message means the same as ours and it is 7 or more out of 10 sure; it would stay after 3 s; no "but why?" stays open; it names who would get it. Not passed after three readers: a simpler story, chosen with the user.
+
+It costs seconds and finds story faults. It cannot judge faces, speed or drawing, so it does not replace the stranger at step 5.
 
 ## A. The stranger (steps 5 and 9)
 > You are an ordinary person scrolling on your phone with the sound off. A short vertical film appears. Look ONLY at these pictures, in this order, with the Read tool (times or numbers are printed above each picture):
