@@ -18,6 +18,9 @@ Every row really happened. The sections stand in the order of the steps: read th
 Step 1, before anything is drawn, and again at step 9. The method is in `script.md`. One 32 s film was drawn, voiced and rendered, then thrown away for faults that stood in its script.
 | Fault | How to see it | Fix |
 |---|---|---|
+| The story is repaired only after many finished pictures, and pictures have to be drawn again | Before the art: is the story with its sentences already passed by two new viewers? | Test the story on the plain-shape stills. A new sentence is tested in a minute: write it on the still, show it to two new viewers, only then draw |
+| Three rounds of new pictures, and the viewer stays 6 of 10 sure of the message: "no words say it" | Ask what the viewer had to guess. A rule, a bet or a deal cannot be drawn | Say the rule once in one short sentence at the moment it is agreed (it gave 7 of 10 at once), and pay it off with a last line of two or three words |
+| "How do the viewers know she sent the video? I can't feel any connection from start to end" (user): the joke needs something that happened before the film, told by a line and a small label on a phone | For every fact ask "how does the viewer know that?" and write the second at which it is **seen**. Read only the pictures, without the words | Let the cause happen in front of us, with the same thing in every scene. Faces and situations tell it, words are extra. The reader who got the words had understood it, so test without them |
 | The first seconds are still: one picture with words on it, or two people side by side and only faces move ("I would stay, but only just", "improve the hook") | `look.py opening`; name what a person did in second 1, 2 and 3. Cover the words: what is wrong here? | A hand is already doing the thing the film is about at 0 s, the first proof of the promise comes before 3 s. Move whole bodies, not only eyes. Snow and a slow camera do not count |
 | Somebody asks "why?" ("why did they decide that?", "why does she open her phone?", "why do both give the same?", "why did he not give it to her at once?") | Before drawing, ask "why?" of the first line, of every action, object and choice, for each person apart, up to the last picture | Answer in the picture or in one short line: the reason inside the first line, a look or a word just before the action, an own reason for each person, two words that show it is a habit ("Every time."). No answer: change the story now |
 | Nobody can connect with the opening | First 3 s are a symbol, a landscape or a person sitting still | Open on a private moment from the viewer's own life, with a feeling, moving in the first second |
@@ -70,11 +73,17 @@ Step 1, before anything is drawn, and again at step 9. The method is in `script.
 | The best new idea is on a small label, with somebody speaking over it | Which thing is new in this film? How long is it alone? | Large, turned to us, silent, about 3 s |
 | A counted thing goes from six to one, and we saw only three go | Write the number behind every picture | Start with fewer, and show each one leave |
 | A smile or a glance gives the surprise away | Does the reader guess the turn before it comes? | No face and no close-up points to the hint. A thing that lies there and looks normal may stay; explain after the turn |
+| App film: a menu item is shown as a feature, but in the app it only opens another product | Search the app's code for every level, mode and number in the film before drawing it, not only for its picture and name | Show only what a user can really do there; count the numbers from the code |
+| The big line contradicts the app screen under it ("you get a penalty" above a button "pass with no penalty") | Read each big line together with every word on the screen below it | Word the line as the screen does ("pick a penalty") |
 
 ## People, hands, cloth
 Steps 2 to 4.
 | Fault | How to see it | Fix |
 |---|---|---|
+| Lines on the back of a hand: with the nails also showing, viewers take them for palm lines and call the hand back to front | One resting hand alone, asked "palm or back?" | Back: nails and knuckles, no long lines. Palm: lines, no nails |
+| Two people react in the same pose, like dancers | Black shapes of both: could you swap them? | Give each a different job in the moment, different head height, different legs |
+| Every leg and hand is right alone, but in the scene the body is a long tube with a child's legs | Measure in heads: collar to hip, hip to knee, knee to ankle, in every picture of the same person | Sitting person in a cartoon: torso about 1.4 heads, thigh about as long, thicker at the hip than the arm. Write the table before the scene, not after |
+| A "hug" is two hands laid on the front of a thing | Black shape only: does it still say hug? | The near arm goes all the way round, shoulder and cheek press against it, the other arm is completely hidden |
 | Who is that? | Show only the figure, even its shadow, to a new agent | Clear shape, hair, clothes. Aim for certain at first sight |
 | Hand too big, too small, not joined | Measure: wrist to fingertip about 3/4 of head height, never over 0.85. Arm starts at a shoulder, same length in every pose | Take hand size from head size in code |
 | Mitten, rake or claw hands | Crop every hand about 4 times larger | Four fingers together and a thumb. One hand shape per job: hang, rest, grip, open palm, touch |
@@ -143,6 +152,8 @@ Steps 2 to 4.
 Steps 2 to 4.
 | Fault | How to see it | Fix |
 |---|---|---|
+| The main thing changes its place between two shots: between the couple in one, behind his back in the next. The order and the lean were right, so the checkers passed it | Lay each still beside the one before: where does the thing stand, in front of whom, behind whom? | Add "stands where" to the state list under every script row |
+| A tower leans to the wrong side for the fall that comes next, and its boxes lie in another order than they were put there. Two fault checkers missed it: they judged pictures, not the story | Hold each still beside its row and the row after it: direction, order, number, who holds what | Write the state of the main thing under every row of the script (order from below, side it leans to) and draw from that list |
 | Night sky turns grey | Look at windows and skies halfway through a change | Mixing blue with gold gives mud. Go through a middle colour, or change it only at the scene change |
 | Looks like flat shapes laid on each other, cheap or made by AI | 5 or 6 frames beside a picture the user likes | Depth, one main light, soft shading, near / middle / far |
 | Things float | Feet, cups, hands without shadow | Contact shadow, one direction |
@@ -221,6 +232,8 @@ Steps 3 and 7.
 | Words or the end logo lie across a window, a frame or snow | Look at every line at its own second, on the moving background | Put the words on calm wall, in two short lines if needed, or move the camera |
 | The opening sentence is cut in the cover or on the profile page | Draw lines at y 240 and y 1680 (of 1920): profile pages show only this middle 3:4 part. Is every line of words inside? | Words start at y 260 or lower; move the camera down with them so they do not land on faces, windows or shelves |
 | Lower words land on something new (a shelf, a card, hair) | Draw every sentence again after moving the words, not only the first | Move the camera or shorten the line gap; a slightly smaller line is better than an overlap |
+| The product's full name, the thing people must search for, is the smallest and palest line of the end card | Ask a stranger what they would type into the store | Name on its own line, strong colour, larger than the price line |
+| A word that jumps inside a sentence hits the line above and its neighbours | Zoom at the top of the jump | Lift about half a line and grow at most 15 %, no white glow around it |
 
 ## Sound and voice
 Steps 1b, 6 and 9.
@@ -234,6 +247,7 @@ Steps 1b, 6 and 9.
 | One person's two sentences sound cut apart, with a pause in the middle (user) | They are separate recordings; measure the silence between them and look for the tone starting again | Record sentences that belong together in ONE take; silence between them under 0.15 s |
 | An answer comes too late and the talk feels fake (user) | Time from the end of the question to the first word of the answer | 0.3 to 0.6 s; longer only when the pause itself is the joke |
 | A person's mouth moves but nothing is heard | List every moving mouth without a voice line | Give a short real line, quieter, and one or two words on screen |
+| The level is right on average, but the peak goes close to 0 dB after the file is packed | Measure the finished mp4, not the wav | Limit at a higher sample rate and leave about 3 dB; then measure again |
 
 ## Render, repair, working with the user
 Steps 8 to 11.

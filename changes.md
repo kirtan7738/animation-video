@@ -1,6 +1,11 @@
 # What changed in this skill
 Newest day first. One line each: date, what was added or removed, which fault caused it.
 
+- 2026-12-31: a story gate before the drawing: three ideas shown to the user first, the user's own reasons for a "no" as first check, two new viewers on plain sketches (7 of 10 each), `script.py --draw` fails without them. Cause: one story was rewritten six times after finished pictures existed, and "SCRIPT PASS" only counted times and words.
+- 2026-12-31: seven rows in `faults.md` from the trash-tower film: body measured in heads, a hug that is no hug, a tower that leans or stands in the wrong place, twin poses, lines on the back of a hand, and a rule that must be said in words (the viewer went from 6 to 7 of 10 with one short sentence).
+- 2026-12-31: app showcase film: check every feature in the code, big line against the screen under it, product name readable on the end card, word jump, peak measured in the mp4.
+- 2026-12-31: a parts sheet (faces, hands with palms, legs with thigh and lower leg) before every scene with people. The user asked for more work on exactly these, for all characters.
+- 2026-12-31: "everything happens on screen": user could not feel a connection in a script that needed an event from before the film, though script check and cold reader had passed it. New rule in `script.md`, section 5, two questions, a silent read (A00) without words.
 - 2026-12-31: the user's rule: the video is made for the selected hook, runs on from start to end, has small hooks on the way and a perfect ending. New section 5 in `script.md`, a column "The viewer now asks", two questions in the script check, and `script.py` fails a row without a small hook. The 20 hooks are numbered.
 - 2026-12-31: ten more hook templates for couple videos (the user kept nine, one was reworded: "Which one of you does this?"), and why others were turned down.
 - 2026-12-31: the hook lines are now templates for any video, with one exact example each (user: the first English ones "look like just for one video").

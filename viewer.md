@@ -4,6 +4,12 @@ A cold reader for the script, a stranger and a fault checker for the pictures. E
 
 Make the pictures with `python tools/look.py whole <video or folder>`; the folder name it prints gives nothing away. A folder that holds the whole draft needs `--fps 12`. Key frames (one still per shot) carry only numbers: add "picture 1 = 0 s, picture 2 = 4 s, ..." to the prompt. The stills without words stay in another folder.
 
+## A00. The silent read (step 1, before the cold read)
+Give a new agent only the seconds and the column "What we see" (hook words allowed, no other words, no names, no reasons).
+> Below are the pictures of a short cartoon without any sound or speech. Use no tools and open no files. 1. Tell the story in three sentences: who wants what, what happens, how does it end? 2. For every picture: why does it happen? Say "I do not know" where you only guess. 3. Is there anything that must have happened before the video or outside the picture? 4. Which pictures do not belong together? 5. Where do you smile?
+
+**Pass:** it tells our story, with our turn and our ending, no "I do not know" at the turn or the end, and nothing under 3 and 4.
+
 ## A0. The cold read (step 1, before drawing)
 Give a new agent only the seconds, pictures and words of the script, typed into the prompt. No title, message, reasons or notes.
 > You are an ordinary person scrolling on your phone. Below is a description of a short cartoon video (__ seconds). Use no tools and open no files. Do not be kind: a dull or confusing moment you hide will bore thousands of people.

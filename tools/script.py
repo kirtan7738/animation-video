@@ -1,9 +1,10 @@
 """Check the timestamps, hook, small hooks, words and length of a script BEFORE anything is drawn.
 
-  script.py <script.md> [--settings project.json]
+  script.py <script.md> [--draw] [--settings project.json]
 
 Reads the first table whose first column is "Seconds" (rows like | 0 to 3.6 | ... |, or 0-3.6). Spoken words must stand in "double quotes" in the column "Words".
-Exit 0 = pass, 1 = faults. "look" lines are hints. It cannot judge the story, the hook or whether it is funny.
+Exit 0 = pass, 1 = faults. "look" lines are hints. SCRIPT PASS is about times and words only: it cannot judge the story, the hook or whether it is funny.
+--draw: use it before any finished drawing. It also fails without the line "**Viewers:** 7, 8" (two new viewers, each 7 or more of 10 sure).
 """
 import argparse, re, sys
 from pathlib import Path
@@ -22,7 +23,7 @@ def table(text):
 
 
 def main():
-    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("script"); a.add_argument("--settings"); o = a.parse_args()
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); a.add_argument("script"); a.add_argument("--settings"); a.add_argument("--draw", action="store_true"); o = a.parse_args()
     S = settings(o.settings); text = Path(o.script).read_text(encoding="utf-8"); head, raw = table(text); bad, look = [], []
     if not raw: raise SystemExit('no table with the columns "Seconds" and "Words" found')
     col = next(i for i, h in enumerate(head) if re.search(r"(?i)word", h)); R = []
@@ -55,6 +56,11 @@ def main():
     long = [r for r in R if r[1] - r[0] > (4 if end <= lo else 8)]
     look += [f"{r[0]:g} to {r[1]:g} s is one long part: what new thing happens inside it?" for r in long]
     if end <= lo and total > 25: look.append(f"{total} spoken words in {end:g} s: a short film needs 25 or fewer")
+    v = re.search(r"(?im)^\W*viewers\W*(.*)$", text); v = [float(x) for x in re.findall(r"(?<![\d.])\d+(?:\.\d+)?", v[1].split("(")[0])] if v else []
+    story = "" if len(v) > 1 and min(v) >= 7 else f"a viewer is only {min(v):g} of 10 sure, 7 needed" if v and min(v) < 7 else "STORY NOT TESTED: two new viewers must be 7 of 10 sure before anything is drawn"
+    if story: (bad if o.draw else look).append(story)
+    for name in ("facts", "the main thing", "changes of mind"):
+        if not re.search(rf"(?im)^\W*{name}\W*\w", text): look.append(f'no line "{name.capitalize()}": see script.md, section 8')
     print(f"{len(R)} parts, {end:g} s, {total} spoken words, hook {R[0][1] - R[0][0]:.1f} s:", "SCRIPT PASS" if not bad else "SCRIPT FAIL"); [print("  -", b) for b in bad]; [print("  look:", x) for x in look]
     return 1 if bad else 0
 

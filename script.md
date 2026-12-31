@@ -31,6 +31,8 @@ Between 20 and 45 s we have only 7 examples. Go there only when the user has hea
 4. **The turn:** "but __ already knew", "but __ does it too", "but it was for __".
 5. **Who sends it to whom:** "the one who __ sends it to the one who __".
 
+**Show the user the three ideas first**, one or two lines each with their hook and last picture, before a full script is written. A "no" costs a minute here and a day after the drawing.
+
 Write three ideas in this form and choose with this table. **The first two are a must: a "no" there means another idea, whatever the rest says.** Of the other five at least four.
 
 | Question | |
@@ -118,11 +120,17 @@ What the user turned down: "She has no idea I saw this", "It all started with th
 | 16 (stops doing this) | something is missing, we fear the worst | the reason is a good one, and the habit comes back |
 
 2. **One line from start to end.** Same place, same people, same object, same wish. Each row happens because of the row before. Nothing starts new after the middle.
-3. **Small hooks on the way.** At the end of every row the viewer asks something new. Write it in the column "The viewer now asks". Shape A: 2 or 3, about every 4 to 5 s. Shape B: one every 5 to 8 s (our own numbers, not counted).
+3. **Everything happens on screen (rule from the user).** The viewer sees each thing that matters while it happens, and before it is needed. No story that began before the film ("on Monday", "you sent me that"), nothing that somebody has to explain, no fact that hangs on a tiny picture or label.
+   - Test: write every fact the story needs and beside it "seen at __ s, by __". A fact with no second on the list, or only told: change the story.
+   - One thing the whole film is about is in every row, and we see it change (full, half, one left, gone).
+   - Situations and faces carry it. Spoken words are optional: **read only the column "What we see". The story, the turn and the ending must be clear from it alone.** Every row names both faces.
+   - Exception: a rule, a bet or a deal cannot be drawn. Say it once, in one sentence of 5 words or so, at the moment it is agreed ("Loser takes out the trash"), and pay it off at the end ("Best of three?").
+   - **A person changes the mind only for a reason we see.** Angry in one row and grinning in the next lost every viewer. Show: what the other one does, the look at it, the look at the person, one eyebrow, then the hand.
+4. **Small hooks on the way.** At the end of every row the viewer asks something new. Write it in the column "The viewer now asks". Shape A: 2 or 3, about every 4 to 5 s. Shape B: one every 5 to 8 s (our own numbers, not counted).
    - What works: a look at something we cannot see yet, a hand that stops, a sound from outside the picture, one thing in the wrong place, a face that knows more, a clock that runs.
    - A question is answered in one of the next two rows, and the answer opens the next one. Only the question of the big hook stays open until the turn.
    - Never "wait for it", never a question that the film forgets.
-4. **A perfect ending** does all of this: it answers the hook, gives one thing nobody expected, belongs to the couple, brings back the first line or action with a new meaning, and stops on the strongest face. Nothing after it. Test: read only the hook and the last row, one after the other. They must sound like question and answer.
+5. **A perfect ending** does all of this: it answers the hook, gives one thing nobody expected, belongs to the couple, brings back the first line or action with a new meaning, and stops on the strongest face. Nothing after it. Test: read only the hook and the last row, one after the other. They must sound like question and answer.
 
 ## 6. Fill in the timestamps
 **Frame A, about 15 s** (the first and third row are what the winners did; the split between them is **ours**)
@@ -177,7 +185,11 @@ The couple gets the last joke, never a side person. The last answer is a face, n
 |---|---|---|---|---|---|
 | 0 to 3.6 | ... | His thought: "Your girlfriend says she's **not hungry**." | ... | ... | ... |
 
+**Facts:** each fact the story needs, with "seen at __ s". A rule or bet: "said at __ s".
+**The main thing:** its state in every row: how many, in which order, where it stands, which way it leans.
+**Changes of mind:** who, at __ s, because we see __ .
 **Why nobody simply ...:** ...
+**Viewers:** 7, 8 (how sure two new viewers were of the message; "not tested" until then)
 **Brand:** small name and icon from __ s, corner __ .
 **Not chosen:** two ideas and two hooks, one line each.
 **Checked:** script.py __ ; list of section 9, every line that is no clear yes: ... ; cold read: ... (or "only the maker has read it").
@@ -190,6 +202,17 @@ The couple gets the last joke, never a side person. The last answer is a face, n
 - Long lists of who holds what go under the table, not into the rows: the cold reader gets the rows.
 
 ## 9. Check, let somebody read it, repair
+**The maker's own "yes" is worth little.** Scripts that passed the tool and all questions below were still turned down by the user. These were the reasons. Go through them first, as somebody who wants to say no:
+
+| The user said | Ask |
+|---|---|
+| "I can't feel any connection from start to end" | Is one visible thing in every row, and does the last row need the first? |
+| "How does the viewer know that?" | Which fact have we only thought, and not shown? |
+| "It feels like chunks" | Can two rows change places? Then they are chunks |
+| "The hook looks like it is for one video", "it does not feel like a hook" | Does it speak to the viewer, and would it work under another video too? |
+| "It is forced", "why would they do that?" | Would this couple do it with no camera there? |
+| "Why both the same?", "why did he not see it?" | Does each person act on what they can see and know at that second? |
+
 1. `python tools/script.py <script.md>` checks times, hook, words and length. Without the tool, check them by hand.
 2. Answer every line:
 
@@ -214,11 +237,14 @@ The couple gets the last joke, never a side person. The last answer is a face, n
 | 17 | Sent by ___ to ___ . Somebody would write under it: ___ (nothing: put a question with two sides in the caption) | repair the caption |
 | 18 | Every row but the last leaves a new small question open, and each one is answered: ___ | rewrite the row |
 | 19 | Hook and last row, read alone, are question and answer: ___ / ___ | rewrite the ending |
+| 20 | Every fact the story needs is seen on screen before it is needed: list with seconds. Nothing happened before the film or outside the picture | rewrite |
+| 21 | A new reader who gets **only** the pictures, no words, can tell the story, the turn and the ending (prompt A00 in `viewer.md`) | rewrite |
 
 Two "rewrite" answers or more: do not polish, go back to section 3. Read the story rows in `faults.md` too, they are the longer list.
-3. **Cold read:** a new agent (or a person) gets only the seconds, pictures and words, with prompt A0 in `viewer.md`. In short: What happens after 3 s, stay or scroll? The message? Where is it dull, where do you ask "but why?" Which line would nobody say? Did you see the end coming? Would you send it, to whom?
+3. **Silent read first** (question 21), then the **cold read:** a new agent (or a person) gets only the seconds, pictures and words, with prompt A0 in `viewer.md`. In short: What happens after 3 s, stay or scroll? The message? Where is it dull, where do you ask "but why?" Which line would nobody say? Did you see the end coming? Would you send it, to whom?
    **Pass:** the message means the same as yours and 7 or more out of 10 sure; it would stay after 3 s; no "but why?" is left open; it can name who gets it. No new agent possible: say that only the maker has read it, and show it to the user before anything is drawn.
-4. Repair, and read again with another new reader. Not passed after three: stop polishing and choose a simpler story with the user. Then show the user the script **and** what the readers did not like.
+4. **Story test, before any finished drawing.** Plain-shape stills, one for each row, with the sentences written on them, go to **two** new viewers (prompt A in `viewer.md`). Pass: both 7 or more, both would keep watching, and no place where **both** were lost. Write the numbers into the line "Viewers". `script.py --draw` fails without them. Both stuck at the same place: that is where a short sentence or a visible reason is missing; better drawing never repaired it.
+5. Repair, and read again with another new reader. Not passed after three: stop polishing and choose a simpler story with the user. Then show the user the script **and** what the readers did not like.
 
 ## 10. A short example (shape A, 15 s)
 | Seconds | What we see | Words | Because of that |
@@ -231,6 +257,16 @@ Two "rewrite" answers or more: do not polish, go back to section 3. Read the sto
 | 12 to 15 | His hand comes into her bag. He looks away as she did | Him: "I'm **not hungry**." | it starts again |
 
 What two cold readers changed here: the middle was three steals and is one; the sticker was talked over and is now silent; "why did he wait?" is answered by "Every time."; the end was a kind offer and is now her own lie coming back.
+
+**How one script got better in six versions (19.6 s, "Every couple has this fight"):**
+| Version | Fault | What helped |
+|---|---|---|
+| 1 | the joke needed a message sent days before | a new story in which all of it happens in one kitchen |
+| 2 to 4 | viewers 6 of 10: "why does he suddenly grin?", "who lost?", "a stop, not an ending" | she hands him the box as a dare; his hand slides off before the tower falls; the egg box goes back into the bin, so the end runs into the start |
+| 5 | still 6 of 10: "no words say it" | one sentence, "Loser takes out the trash": 7 of 10 |
+| 6 | "I don't know who lost" | last line "Best of three?": the restart is understood |
+
+Every one of these could have been found on plain sketches.
 
 ## 11. A long example (shape B, 64 s, our own, not drawn)
 | Seconds | What we see | Words | Because of that |

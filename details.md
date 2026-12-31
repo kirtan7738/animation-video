@@ -38,6 +38,14 @@ Details never repair a weak story. The opening line, the plain-shape draft, the 
 - 3D: one skin over the bones. Look at shoulder, elbow, hip and knee at full bend: no thin, pinched places.
 - **Test before any scene:** stand, sit, reach up, walk one double step, hold a thing with both hands.
 
+**Parts first: faces, hands, legs, before every scene with people (the user asks for this most)**
+Draw each one alone and large, put all on one sheet (`parts.jpg`), look at each, repair. Only then build the scene.
+- **Face.** Write the feeling in one word, then what each part does: brows, upper and lower lids, where the eyes look, cheeks, mouth, tilt of the head. Slightly uneven brows and mouth look alive. Two people in one picture never have the same face. A face from an old film only when it fits exactly.
+  - Cover the mouth: is the feeling still in the eyes? Cover the eyes: still in the mouth? Show the face alone to a stranger: which feeling?
+  - A big smile pushes the cheeks up and narrows the eyes. Teeth as one light shape, not single teeth. Attractive in every feeling, fear and laughing too.
+- **Hand and palm.** Which side do we see, and is it left or right? The palm is a shape of its own, about as long as the middle finger, with the ball of the thumb and one or two creases. Four fingers of different length with joints, narrower at the tips; the thumb starts low, near the wrist. The wrist is clearly narrower than the palm. Hand as long as the face from chin to hairline, a woman's a little smaller. Pressing: fingers flat and spread. Loose: half open, each a little different. Holding: the thumb stands against the fingers, and the thing covers part of them.
+- **Leg.** Hip, knee, ankle first. Thigh and lower leg are about equally long; what points at us looks shorter and wider. The thigh is widest at the hip and narrows to the knee. The calf is fullest in its upper third and narrows to the ankle. The knee is a joint with folds, not a bend in a tube. Heel and toes on every foot. In a sitting person at least one whole leg can be followed from hip to foot.
+
 **Folds in cloth**
 - A fold starts where cloth is held or squeezed: shoulder, armpit, inside of the elbow, belt, back of the knee. It fades out from there. No folds in the middle of nothing.
 - Heavy cloth (wool coat, blanket): few, wide, soft folds, and the hem swings late and little. Thin cloth: many, small, sharp folds, and it moves early.
