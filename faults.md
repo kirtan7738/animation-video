@@ -80,6 +80,7 @@ Step 1, before anything is drawn, and again at step 9. The method is in `script.
 Steps 2 to 4.
 | Fault | How to see it | Fix |
 |---|---|---|
+| The key moment is a hand laid on another hand, seen from behind: the arm folds back over itself and looks like a stump, both hands become one lump of the same colour. It passed as a still because the maker knew what it was | Crop only the two hands and the arm, large, and give them to a new checker: whose hand is which, where is the elbow? | Elbow clearly out to the side so that upper arm and forearm make an open triangle against a plain background; fingers spread across the other hand, knuckles of the lower hand still visible. Draw three versions of the pose side by side and choose |
 | "Improve the characters more", "fix the nose and ears of the boy, give him a cute smile" (user): 3D heads like clay, hair and beard one solid lump, eyes as balls with a cap, ears as flat discs, a thin closed mouth | Each head alone and large, from the front, half turned, side and back. Cover the clothes: is it still a person you like? | Hair and beard from many thin strands over a dark base. Lids as part of the face with an almond opening. Small round nose. Ear with rim, inner fold, lobe. Child: open smile, one clean row of teeth, cheeks up, both corners even. Lay lips and brows on the real surface of the face, never at guessed depths |
 | 3D strands: a black hole where the moustache hangs over the upper lip, bright bits of a thing behind the head between loose strands, the bowed head from behind bare like an empty face | Zoom on mouth, temple and neck in every pose of the head, not only in the main one | Moustache ends above the upper lip and casts no shadow on it. End a strand where it meets the shoulder. Hair low on the neck |
 | Lines on the back of a hand: with the nails also showing, viewers take them for palm lines and call the hand back to front | One resting hand alone, asked "palm or back?" | Back: nails and knuckles, no long lines. Palm: lines, no nails |
@@ -179,6 +180,7 @@ Steps 2 to 4.
 Step 6, on strips.
 | Fault | How to see it | Fix |
 |---|---|---|
+| The opening is counted as QUIET although sparks fall and an arm lifts: all of it is small | `look.py opening` | Start in the middle of a big event (something already bursting in the first picture), and move the first action of the person before 0.5 s |
 | An arm ends without a hand, or the hand vanishes behind its own sleeve for 2 to 4 pictures of a swing | Every picture of the swing at full rate (not every second one), on the finished file too: is the whole hand there each time? | Draw hand and forearm after the sleeve during the swing, in every picture; hide a hand only behind a thing that really covers it. Never swing it round the lower way |
 | Body goes paper-thin or legs bend like a snake in a turn | Strip of the turn, middle | Quick turn (about 0.45 s) that never gets narrower than about 0.8 of the body |
 | A thing jumps, flashes or swaps layer for one picture | `check.py`, then a strip there | Change front and back in one picture, only while the two do not touch or are hidden; never by fading |
@@ -255,6 +257,7 @@ Steps 1b, 6 and 9.
 Steps 8 to 11.
 | Fault | How to see it | Fix |
 |---|---|---|
+| 3D person: every moving picture needs new body shapes, so a full render looks endless | Time one picture that moves and one that is still | Keep every built part until its own pose changes, breathe with a small scale of the whole body, put hair and cloth wind in the shader. Several browsers take blocks of 12 pictures; finished pictures are saved and skipped |
 | Whole film drawn again for a small repair | | `reuse.mjs`; a copy of the film's folder before every render |
 | One fault repaired, the film drawn again, and the same check fails for another reason | A line of the report can name two faults ("past the left line, past the right line"), and only the worst second is shown | Read the whole report and list every fault first. After the repair, draw a few stills of each place and run the words check on them before the render |
 | Pale bands or blocks in a sky or a soft colour change, only in some pictures | Draw about 100 pictures with the graphics card and with the processor, compare them, and look at the worst ones by eye | Final film with the way that is clean, even when it is slower; the quick way for drafts. Test again for each look: 3D can be clean on the card where flat drawings are not |

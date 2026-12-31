@@ -1,6 +1,7 @@
 # What changed in this skill
 Newest day first. One line each: date, what was added or removed, which fault caused it.
 
+- 2027-01-01: hand on a hand seen from behind, quiet opening, quick 3D render (from the first finished 3D film).
 - 2026-12-31: two rows in `faults.md` for 3D heads (hair as a lump, nose, ears, smile, strands over the mouth). Cause: a user liked the story but asked twice for better characters.
 - 2026-12-31: a story gate before the drawing: three ideas shown to the user first, the user's own reasons for a "no" as first check, two new viewers on plain sketches (7 of 10 each), `script.py --draw` fails without them. Cause: one story was rewritten six times after finished pictures existed, and "SCRIPT PASS" only counted times and words.
 - 2026-12-31: seven rows in `faults.md` from the trash-tower film: body measured in heads, a hug that is no hug, a tower that leans or stands in the wrong place, twin poses, lines on the back of a hand, and a rule that must be said in words (the viewer went from 6 to 7 of 10 with one short sentence).
